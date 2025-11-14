@@ -195,12 +195,12 @@ CREATE TABLE IF NOT EXISTS app_settings (
 -- Insert default settings
 INSERT INTO app_settings (setting_key, setting_value, setting_type, description) VALUES
 -- Telegram settings
-('telegram_bot_token', 'your_telegram_bot_token_here', 'telegram', 'Telegram Bot Token'),
+('telegram_bot_token', '8315634817:AAFzbhBFOTgS64_F9SeiyU6yLsRvcrUVoIM', 'telegram', 'Telegram Bot Token'),
 ('telegram_chat_id', '-1003254233163', 'telegram', 'Target Telegram Chat ID'),
 ('telegram_webhook_url', 'http://72.60.78.251:5000/api/webhooks/telegram', 'telegram', 'Telegram Webhook URL'),
 
 -- Apify settings
-('apify_token', 'your_apify_token_here', 'apify', 'Apify API Token'),
+('apify_token', 'apify_api_ilJwajA3MfyetvJB1rNd1K6jCGzFfz3lYQ0r', 'apify', 'Apify API Token'),
 ('apify_actor_id', 'hpix~ig-reels-scraper', 'apify', 'Apify Actor ID'),
 ('apify_batch_size', '50', 'apify', 'Videos per scraper batch'),
 ('apify_scraper_enabled', 'true', 'apify', 'Enable automatic scraping'),
